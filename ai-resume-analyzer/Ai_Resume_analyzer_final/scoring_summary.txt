@@ -1,0 +1,16 @@
+AI RESUME ANALYZER - SCORING SUMMARY
+======================================================================
+
+Total Resumes Scored: 962
+
+Category Distribution:
+  Average     :  342 ( 35.6%)
+  Excellent   :   17 (  1.8%)
+  Good        :  107 ( 11.1%)
+  Poor        :  496 ( 51.6%)
+
+Quality Score Statistics:
+  Mean: 29.9
+  Median: 28.0
+  Min: 10.0
+  Max: 80.0

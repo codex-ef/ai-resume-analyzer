@@ -1,0 +1,144 @@
+agile
+airflow
+ajax
+algorithms
+amazon web services
+android
+angular
+ansible
+api
+artificial intelligence
+asp.net
+aws
+azure
+bash
+bootstrap
+c
+c#
+c++
+cassandra
+ci/cd
+cnn
+computer vision
+confluence
+css
+cucumber
+dart
+data analysis
+data science
+data structures
+debugging
+deep learning
+django
+docker
+dynamodb
+elasticsearch
+excel
+express
+fastapi
+firebase
+flask
+flutter
+gcp
+git
+github
+gitlab
+go
+golang
+google analytics
+google cloud
+graphql
+hadoop
+html
+ios
+java
+javascript
+jenkins
+jest
+jira
+jquery
+junit
+k8s
+kafka
+kanban
+keras
+kotlin
+kubernetes
+laravel
+linux
+looker
+lstm
+machine learning
+matlab
+matplotlib
+microservices
+microsoft azure
+mobile app
+mobile development
+mongodb
+mysql
+natural language processing
+networking
+neural networks
+nlp
+node.js
+nodejs
+numpy
+objective-c
+oop
+oracle
+pandas
+perl
+php
+postgres
+postgresql
+power bi
+project management
+pytest
+python
+pytorch
+qa
+qlik
+quality assurance
+r
+random forest
+react
+react native
+reactjs
+redis
+rest api
+rnn
+ruby
+rust
+sap
+sass
+scala
+scikit-learn
+scipy
+scrum
+seaborn
+security
+selenium
+shell scripting
+sklearn
+spark
+spring
+spring boot
+sql
+sql server
+sqlite
+swift
+system design
+tableau
+tailwind
+tensorflow
+terraform
+test automation
+testing
+trello
+typescript
+vue
+vuejs
+webpack
+xamarin
+xgboost

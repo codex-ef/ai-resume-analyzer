@@ -1,0 +1,20 @@
+FEATURE DESCRIPTIONS
+
+total_skills: Total number of skills found
+programming_skills: Count of programming languages
+web_skills: Count of web development skills
+data_ml_skills: Count of ML/Data Science skills
+database_skills: Count of database skills
+cloud_skills: Count of cloud/DevOps skills
+mobile_skills: Count of mobile development skills
+experience_years: Years of experience extracted
+word_count: Total words in resume
+unique_ratio: Ratio of unique words
+avg_word_length: Average word length
+bert_embedding_norm: BERT embedding magnitude
+bert_embedding_mean: BERT embedding average
+bert_embedding_std: BERT embedding variance
+skill_density: Skills per 100 words
+has_programming: Has programming skills (0/1)
+has_ml: Has ML skills (0/1)
+has_cloud: Has cloud skills (0/1)
